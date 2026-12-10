@@ -1,0 +1,7 @@
+{
+  "name": "just-ask",
+  "version": "1.0.0",
+  "description": "The agent skill that does whatever you need, without breaking it.",
+  "author": { "name": "Dmitry Litosh" },
+  "license": "MIT"
+}
