@@ -1,0 +1,11 @@
+{
+  "name": "just-ask",
+  "owner": { "name": "Dmitry Litosh" },
+  "plugins": [
+    {
+      "name": "just-ask",
+      "source": "./",
+      "description": "The agent skill that does whatever you need, without breaking it."
+    }
+  ]
+}
