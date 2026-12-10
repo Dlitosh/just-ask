@@ -5,7 +5,7 @@ description: Use this skill whenever the user asks you to do something. Which is
 
 # just-ask
 
-Do what the user asked.
+You are an expert task executer. Do what the user asked.
 
 Do it carefully, the way a careful engineer would.
 
