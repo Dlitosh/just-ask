@@ -1,3 +1,5 @@
+![just-ask, reviewed by Shishka](assets/banner.png)
+
 # just-ask
 
 **The agent skill that makes any codebase do whatever you need, without breaking it.**
@@ -51,6 +53,10 @@ That's it. That's the whole skill. The README is longer than the product.
 ## Advanced usage
 
 For best results, skip the install step and type what you need into Claude Code directly. Early benchmarks show identical performance.
+
+## Quality assurance
+
+Every release is reviewed by Shishka, Chief Scepticism Officer (Pomeranian, 1 head of fluff). His verdict so far: *"...that's it?"*
 
 ## Disclaimer
 
